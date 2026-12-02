@@ -1,0 +1,6 @@
+@EndUserText.label: 'Z11_C_CONNECTION'
+@MappingRole: true
+define role Z11_C_CONNECTION {
+  grant select on Z11_C_CONNECTION
+  where INHERITING CONDITIONS FROM ENTITY Z11_R_CONNECTION REPLACING { ROOT WITH _BaseEntity };
+}

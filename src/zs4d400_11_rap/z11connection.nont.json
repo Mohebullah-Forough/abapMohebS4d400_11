@@ -1,0 +1,11 @@
+{
+  "formatVersion": "1",
+  "header": {
+    "description": "SAP Object Node Type Z11CONNECTION",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "name": "Z11CONNECTION",
+  "sapObjectType": "Z11CONNECTION",
+  "rootNode": true
+}
